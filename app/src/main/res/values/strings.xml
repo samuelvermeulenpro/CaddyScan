@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ══ App ══════════════════════════════════════════════════════════════ -->
+    <string name="app_name">CaddyScan</string>
+    <string name="app_version">Version 1.0.0</string>
+    <string name="app_author">Samuel Vermeuleno</string>
+    <string name="app_subtitle">Développeur Consultant Informatique &amp; Internet</string>
+
+    <!-- ══ Actions communes ══════════════════════════════════════════════════ -->
+    <string name="action_cancel">Annuler</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_delete_all">Tout supprimer</string>
+    <string name="action_save">Enregistrer les modifications</string>
+    <string name="action_add_product">Ajouter le produit</string>
+    <string name="action_add">Ajouter</string>
+    <string name="action_edit">Modifier</string>
+    <string name="action_scan">Scanner</string>
+    <string name="action_choose_file">Choisir un fichier</string>
+    <string name="action_about">À propos</string>
+    <string name="action_sort_by_date">Tri par date</string>
+    <string name="action_sort_by_group">Tri par groupe</string>
+    <string name="action_export">Exporter la liste</string>
+    <string name="action_import">Importer une sauvegarde</string>
+
+    <!-- ══ MainActivity ══════════════════════════════════════════════════════ -->
+    <string name="empty_list_message">Aucun produit scanné\nAppuyez sur le bouton pour commencer</string>
+
+    <!-- ══ ScannerActivity ═══════════════════════════════════════════════════ -->
+    <string name="scan_hint">Placez le code-barres dans le cadre</string>
+    <string name="scan_detected">Code détecté : </string>
+    <string name="permission_camera_denied">Permission caméra refusée</string>
+    <string name="camera_init_failed">Impossible d\'ouvrir l\'appareil photo</string>
+
+    <!-- ══ Formulaires (Add / Edit) ══════════════════════════════════════════ -->
+    <string name="title_add_product">Ajouter un produit</string>
+    <string name="title_edit_product">Modifier le produit</string>
+    <string name="label_image">IMAGE</string>
+    <string name="label_barcode">CODE-BARRES</string>
+    <string name="label_product_info">INFORMATIONS PRODUIT</string>
+    <string name="hint_barcode">EAN-13, QR, UPC…</string>
+    <string name="hint_name">Nom du produit *</string>
+    <string name="hint_brand">Marque</string>
+    <string name="hint_quantity">Quantité (ex : 500g, 1L)</string>
+    <string name="hint_nutriscore">Nutri-score</string>
+    <string name="hint_group">Groupe / Catégorie</string>
+    <string name="hint_categories">Catégories</string>
+    <string name="hint_ingredients">Ingrédients</string>
+    <string name="btn_take_photo">Prendre une photo</string>
+    <string name="btn_pick_gallery">Choisir depuis la galerie</string>
+
+    <!-- ══ Fiche produit ══════════════════════════════════════════════════════ -->
+    <string name="label_barcode_field">Code-barres</string>
+    <string name="label_brand">Marque</string>
+    <string name="label_quantity">Quantité</string>
+    <string name="label_categories">Catégories</string>
+    <string name="label_ingredients">Ingrédients</string>
+    <string name="scanned_at_prefix">Scanné le </string>
+    <string name="nutriscore_prefix">Nutri-score : </string>
+
+    <!-- ══ Groupes ════════════════════════════════════════════════════════════ -->
+    <string name="group_default">Sans groupe</string>
+
+    <!-- ══ Messages produit ══════════════════════════════════════════════════ -->
+    <string name="product_added">Produit ajouté !</string>
+    <string name="product_updated">Produit mis à jour !</string>
+    <string name="product_already_in_list">Produit déjà dans la liste</string>
+    <string name="product_not_found">Produit non trouvé — saisie manuelle possible</string>
+    <string name="product_unknown">Produit inconnu</string>
+    <string name="product_not_found_db">Produit introuvable</string>
+
+    <!-- ══ Validation formulaires ════════════════════════════════════════════ -->
+    <string name="error_barcode_required">Le code-barres est requis</string>
+    <string name="error_barcode_duplicate">Ce code-barres existe déjà dans la liste</string>
+    <string name="error_name_required">Le nom du produit est requis</string>
+    <string name="error_name_required_short">Le nom est requis</string>
+
+    <!-- ══ Erreurs réseau / image ═════════════════════════════════════════════ -->
+    <string name="error_network">Erreur réseau : </string>
+    <string name="error_image_processing">Erreur lors du traitement de l\'image</string>
+
+    <!-- ══ Suppression ════════════════════════════════════════════════════════ -->
+    <string name="dialog_delete_title">Supprimer</string>
+    <string name="dialog_delete_all_title">Vider la liste</string>
+    <string name="dialog_delete_all_message">Supprimer tous les produits ?</string>
+
+    <!-- ══ Export ═════════════════════════════════════════════════════════════ -->
+    <string name="export_success_title">Export réussi ✓</string>
+    <string name="export_empty">Liste vide, rien à exporter</string>
+    <string name="export_error_title">Erreur export</string>
+    <string name="export_write_error">Erreur d\'écriture : </string>
+
+    <!-- ══ Import ═════════════════════════════════════════════════════════════ -->
+    <string name="import_dialog_title">Importer une sauvegarde</string>
+    <string name="import_dialog_message">Les produits seront ajoutés à la liste existante. Les doublons seront ignorés.</string>
+    <string name="import_success_title">Import réussi ✓</string>
+    <string name="import_error_title">Erreur import</string>
+    <string name="import_invalid_file">Fichier de sauvegarde invalide</string>
+    <string name="import_corrupted_file">Fichier invalide ou corrompu : </string>
+
+    <!-- ══ À propos ═══════════════════════════════════════════════════════════ -->
+    <string name="about_section_licence">LICENCE</string>
+    <string name="about_section_libraries">BIBLIOTHÈQUES OPEN SOURCE</string>
+    <string name="about_section_data">DONNÉES PRODUITS</string>
+    <string name="about_licence_name">GNU Affero General Public License v3.0</string>
+    <string name="about_licence_description">Ce logiciel est distribué sous licence libre AGPL-3.0. Le code source doit rester accessible à tous les utilisateurs, y compris en cas de déploiement réseau.</string>
+    <string name="about_licence_button">Consulter la licence AGPL-3.0 →</string>
+    <string name="about_data_description">Les informations produits proviennent de la base de données collaborative Open Food Facts, disponible sous licence Open Database License (ODbL). Merci à tous les contributeurs !</string>
+    <string name="about_content_description">Logo Appli</string>
+
+    <!-- Bibliothèques -->
+    <string name="lib_off_name">Open Food Facts API</string>
+    <string name="lib_off_desc">Base de données collaborative de produits alimentaires — ODbL</string>
+    <string name="lib_camerax_name">AndroidX CameraX 1.3.1</string>
+    <string name="lib_camerax_desc">Accès caméra et aperçu temps réel — Apache 2.0</string>
+    <string name="lib_mlkit_name">Google ML Kit 17.2.0</string>
+    <string name="lib_mlkit_desc">Détection et décodage de codes-barres — Apache 2.0</string>
+    <string name="lib_retrofit_name">Retrofit 2.9.0</string>
+    <string name="lib_retrofit_desc">Client HTTP pour les appels API REST — Apache 2.0</string>
+    <string name="lib_okhttp_name">OkHttp 4.11.0</string>
+    <string name="lib_okhttp_desc">Couche réseau HTTP / intercepteurs de logs — Apache 2.0</string>
+    <string name="lib_gson_name">Gson (Google)</string>
+    <string name="lib_gson_desc">Sérialisation / désérialisation JSON — Apache 2.0</string>
+    <string name="lib_room_name">AndroidX Room 2.6.1</string>
+    <string name="lib_room_desc">Persistance locale SQLite avec ORM — Apache 2.0</string>
+    <string name="lib_glide_name">Glide 4.16.0</string>
+    <string name="lib_glide_desc">Chargement et mise en cache d\'images — BSD / Apache 2.0</string>
+
+</resources>
