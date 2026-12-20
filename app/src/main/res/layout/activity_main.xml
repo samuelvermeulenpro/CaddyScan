@@ -12,13 +12,13 @@
         android:elevation="4dp">
         <androidx.appcompat.widget.Toolbar
             app:theme="@style/ThemeOverlay.BarcodeScanner.Toolbar"
-            app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.DayNight"
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="@color/card_background"
             app:title="@string/app_name"
-            app:titleTextColor="@color/primary" />
+            app:titleTextColor="@color/brand" />
         <View
             android:layout_width="match_parent"
             android:layout_height="3dp"
@@ -53,6 +53,7 @@
         android:textSize="15sp"
         android:visibility="gone"
         android:drawableTop="@drawable/ic_barcode_scan"
+        android:drawableTint="@color/text_secondary"
         android:drawablePadding="12dp"
         android:padding="16dp" />
 

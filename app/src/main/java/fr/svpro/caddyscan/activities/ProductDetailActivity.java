@@ -1,6 +1,7 @@
 package fr.svpro.caddyscan.activities;
 
 import android.content.Intent;
+import android.content.res.ColorStateList;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuItem;
@@ -114,7 +115,11 @@ public class ProductDetailActivity extends AppCompatActivity {
                 case "E": color = 0xFFE63E11; break;
                 default:  color = 0xFF9E9E9E; break;
             }
-            chipNutriscore.setTextColor(color);
+            // Pastille pleine aux couleurs officielles : lisible en mode clair et sombre.
+            // Texte foncé sur B (vert clair) et C (jaune), blanc sinon.
+            boolean lightBg = grade.equals("B") || grade.equals("C");
+            chipNutriscore.setChipBackgroundColor(ColorStateList.valueOf(color));
+            chipNutriscore.setTextColor(lightBg ? 0xFF1B2A38 : 0xFFFFFFFF);
         } else {
             layoutNutriscore.setVisibility(View.GONE);
         }

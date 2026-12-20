@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mode sombre : palette Taskman (prefers-color-scheme: dark) -->
+<resources>
+    <!-- Marque -->
+    <color name="primary">#1F6FA8</color>          <!-- btn : fonds d'action -->
+    <color name="brand">#5BB8E8</color>            <!-- accent : titres, icônes, liens -->
+    <color name="primary_dark">#0B1A2A</color>
+    <color name="primary_hover">#2A84C4</color>    <!-- btn-hover -->
+    <color name="accent">#5BB8E8</color>
+    <color name="grey_brand">#8C9293</color>
+
+    <!-- Surfaces & texte -->
+    <color name="background">#0B1A2A</color>       <!-- bg -->
+    <color name="card_background">#112538</color>  <!-- card -->
+    <color name="line">#223C55</color>             <!-- line -->
+    <color name="text_primary">#E6EDF3</color>     <!-- fg -->
+    <color name="text_secondary">#93A4B5</color>   <!-- muted -->
+
+    <!-- États -->
+    <color name="warning">#FB923C</color>
+    <color name="error">#F87171</color>            <!-- err -->
+    <color name="success">#4ADE80</color>          <!-- ok -->
+</resources>

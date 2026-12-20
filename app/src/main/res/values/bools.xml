@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Icônes sombres dans la barre d'état (fond clair) -->
+    <bool name="light_status_bar">true</bool>
+</resources>

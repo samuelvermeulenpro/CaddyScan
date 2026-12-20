@@ -3,6 +3,7 @@
 <resources>
     <!-- Marque -->
     <color name="primary">#0C3C65</color>          <!-- accent / brand / btn -->
+    <color name="brand">#0C3C65</color>            <!-- titres, icônes, liens -->
     <color name="primary_dark">#082A47</color>     <!-- barre d'état -->
     <color name="primary_hover">#164F82</color>    <!-- btn-hover (état pressé) -->
     <color name="accent">#5BB8E8</color>           <!-- accent2 -->

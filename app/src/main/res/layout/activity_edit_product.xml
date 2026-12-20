@@ -11,12 +11,12 @@
         android:layout_height="wrap_content">
         <androidx.appcompat.widget.Toolbar
             app:theme="@style/ThemeOverlay.BarcodeScanner.Toolbar"
-            app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.DayNight"
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="@color/card_background"
-            app:titleTextColor="@color/primary" />
+            app:titleTextColor="@color/brand" />
         <View
             android:layout_width="match_parent"
             android:layout_height="3dp"
@@ -91,11 +91,11 @@
                         android:text="@string/btn_pick_gallery"
                         android:textSize="13sp"
                         style="@style/Widget.BarcodeScanner.Button.Outlined"
-                        app:strokeColor="@color/primary"
-                        android:textColor="@color/primary"
+                        app:strokeColor="@color/brand"
+                        android:textColor="@color/brand"
                         app:icon="@drawable/ic_gallery"
                         app:iconSize="18dp"
-                        app:tint="@color/primary" />
+                        app:tint="@color/brand" />
 
                 </LinearLayout>
 

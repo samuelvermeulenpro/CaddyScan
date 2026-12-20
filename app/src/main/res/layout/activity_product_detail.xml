@@ -12,12 +12,12 @@
 
         <androidx.appcompat.widget.Toolbar
             app:theme="@style/ThemeOverlay.BarcodeScanner.Toolbar"
-            app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.DayNight"
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="@color/card_background"
-            app:titleTextColor="@color/primary" />
+            app:titleTextColor="@color/brand" />
 
         <View
             android:layout_width="match_parent"

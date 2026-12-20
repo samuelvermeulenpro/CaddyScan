@@ -11,12 +11,12 @@
         android:layout_height="wrap_content">
         <androidx.appcompat.widget.Toolbar
             app:theme="@style/ThemeOverlay.BarcodeScanner.Toolbar"
-            app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.DayNight"
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="@color/card_background"
-            app:titleTextColor="@color/primary" />
+            app:titleTextColor="@color/brand" />
         <View
             android:layout_width="match_parent"
             android:layout_height="3dp"
@@ -129,7 +129,7 @@
                                 android:layout_width="28dp"
                                 android:layout_height="28dp"
                                 android:src="@drawable/ic_licence"
-                                app:tint="@color/primary"
+                                app:tint="@color/brand"
                                 android:layout_marginEnd="14dp" />
 
                             <LinearLayout
@@ -162,8 +162,8 @@
                             android:text="@string/about_licence_button"
                             android:textSize="13sp"
                             style="@style/Widget.BarcodeScanner.Button.Outlined"
-                            app:strokeColor="@color/primary"
-                            android:textColor="@color/primary" />
+                            app:strokeColor="@color/brand"
+                            android:textColor="@color/brand" />
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
 
