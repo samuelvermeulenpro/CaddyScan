@@ -9,3 +9,18 @@
 .externalNativeBuild
 .cxx
 local.properties
+# ── Signature (ne JAMAIS versionner) ─────────────────────────────────────
+*.jks
+*.keystore
+keystore.properties
+
+# ── Artefacts de release / build ─────────────────────────────────────────
+/app/release/
+*.apk
+*.aab
+output-metadata.json
+
+# ── Divers ───────────────────────────────────────────────────────────────
+*.hprof
+.kotlin/
+Thumbs.db
