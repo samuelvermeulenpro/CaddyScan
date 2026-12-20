@@ -76,9 +76,12 @@
 
 ## Captures d'écran
 
-| Liste groupée | Fiche produit | Ajout manuel |
-|:---:|:---:|:---:|
-| *(à compléter)* | *(à compléter)* | *(à compléter)* |
+| | Liste groupée | Fiche produit | Ajout manuel |
+|:---:|:---:|:---:|:---:|
+| **Clair** | ![Liste groupée — mode clair](docs/screenshots/list-light.jpg) | ![Fiche produit — mode clair](docs/screenshots/detail-light.jpg) | ![Ajout manuel — mode clair](docs/screenshots/add-light.jpg) |
+| **Sombre** | ![Liste groupée — mode sombre](docs/screenshots/list-dark.jpg) | ![Fiche produit — mode sombre](docs/screenshots/detail-dark.jpg) | ![Ajout manuel — mode sombre](docs/screenshots/add-dark.jpg) |
+
+*Captures réalisées sur Galaxy Tab S5e (Android 11), version 1.1.0.*
 
 ---
 
