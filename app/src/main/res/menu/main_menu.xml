@@ -6,6 +6,7 @@
         android:id="@+id/action_add"
         android:title="Ajouter"
         android:icon="@drawable/ic_add"
+        app:iconTint="@color/primary"
         app:showAsAction="always" />
 
     <item

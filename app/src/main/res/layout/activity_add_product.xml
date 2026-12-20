@@ -10,13 +10,17 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
         <androidx.appcompat.widget.Toolbar
-            app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:theme="@style/ThemeOverlay.BarcodeScanner.Toolbar"
             app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            android:background="@color/primary"
-            app:titleTextColor="@android:color/white" />
+            android:background="@color/card_background"
+            app:titleTextColor="@color/primary" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="@drawable/brand_gradient_line" />
     </com.google.android.material.appbar.AppBarLayout>
 
     <ScrollView
@@ -84,7 +88,7 @@
                         android:layout_marginTop="8dp"
                         android:text="@string/btn_pick_gallery"
                         android:textSize="13sp"
-                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        style="@style/Widget.BarcodeScanner.Button.Outlined"
                         app:strokeColor="@color/primary"
                         android:textColor="@color/primary"
                         app:icon="@drawable/ic_gallery"

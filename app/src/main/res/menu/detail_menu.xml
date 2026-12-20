@@ -5,5 +5,6 @@
         android:id="@+id/action_edit"
         android:title="Modifier"
         android:icon="@drawable/ic_edit"
+        app:iconTint="@color/primary"
         app:showAsAction="ifRoom" />
 </menu>

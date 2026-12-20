@@ -1,12 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Palette alignée sur la charte SV Pro (Taskman — assets/style.css) -->
 <resources>
-    <color name="primary">#1976D2</color>
-    <color name="primary_dark">#1565C0</color>
-    <color name="accent">#03DAC6</color>
-    <color name="background">#F5F5F5</color>
-    <color name="card_background">#FFFFFF</color>
-    <color name="text_primary">#212121</color>
-    <color name="text_secondary">#757575</color>
-    <color name="warning">#E65100</color>
-    <color name="ic_launcher_background">#1976D2</color>
+    <!-- Marque -->
+    <color name="primary">#0C3C65</color>          <!-- accent / brand / btn -->
+    <color name="primary_dark">#082A47</color>     <!-- barre d'état -->
+    <color name="primary_hover">#164F82</color>    <!-- btn-hover (état pressé) -->
+    <color name="accent">#5BB8E8</color>           <!-- accent2 -->
+    <color name="grey_brand">#8C9293</color>       <!-- grey -->
+
+    <!-- Surfaces & texte -->
+    <color name="background">#F3F6F9</color>       <!-- bg -->
+    <color name="card_background">#FFFFFF</color>  <!-- card -->
+    <color name="line">#DDE4EA</color>             <!-- line -->
+    <color name="text_primary">#1B2A38</color>     <!-- fg -->
+    <color name="text_secondary">#667584</color>   <!-- muted -->
+
+    <!-- États -->
+    <color name="warning">#C2410C</color>          <!-- produit sans nom -->
+    <color name="error">#B91C1C</color>            <!-- err -->
+    <color name="success">#15803D</color>          <!-- ok -->
+
+    <color name="ic_launcher_background">#0C3C65</color>
 </resources>

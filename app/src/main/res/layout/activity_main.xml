@@ -11,14 +11,18 @@
         android:layout_height="wrap_content"
         android:elevation="4dp">
         <androidx.appcompat.widget.Toolbar
-            app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:theme="@style/ThemeOverlay.BarcodeScanner.Toolbar"
             app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            android:background="@color/primary"
+            android:background="@color/card_background"
             app:title="@string/app_name"
-            app:titleTextColor="@android:color/white" />
+            app:titleTextColor="@color/primary" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="@drawable/brand_gradient_line" />
     </com.google.android.material.appbar.AppBarLayout>
 
     <!-- SwipeRefreshLayout wraps the RecyclerView -->

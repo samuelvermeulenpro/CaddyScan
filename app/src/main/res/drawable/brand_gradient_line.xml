@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Liseré sous la barre d'outils, comme le header Taskman :
+     linear-gradient(90deg, #0c3c65, #5bb8e8 60%, #8c9293) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:type="linear"
+        android:angle="0"
+        android:startColor="@color/primary"
+        android:centerX="0.6"
+        android:centerColor="@color/accent"
+        android:endColor="@color/grey_brand" />
+</shape>
