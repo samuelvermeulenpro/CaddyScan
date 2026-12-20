@@ -10,8 +10,8 @@ android {
         applicationId "fr.svpro.caddyscan"
         minSdk 28
         targetSdk 37
-        versionCode 101
-        versionName "1.0.1"
+        versionCode 110
+        versionName "1.1.0"
 
         // Limiter aux ABI ARM réels
         // Retirer si vous testez sur émulateur x86/x86_64
