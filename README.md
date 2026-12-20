@@ -53,6 +53,20 @@
 - Compatible avec le partage entre appareils (Drive, e-mail, USB…)
 - Aucune permission de stockage requise (Storage Access Framework)
 
+### Apparence
+- Thème aux couleurs **SV Pro**, aligné sur la charte graphique de Taskman
+- **Mode sombre automatique** : l'application suit le réglage clair/sombre d'Android, y compris la programmation horaire
+- Barre d'outils claire (ou bleu nuit en mode sombre) soulignée d'un liseré dégradé marine → bleu ciel → gris
+- Pastille Nutri-score aux couleurs officielles, lisible dans les deux modes
+
+| | Mode clair | Mode sombre |
+|---|---|---|
+| Fond | `#F3F6F9` | `#0B1A2A` |
+| Cartes / barre d'outils | `#FFFFFF` | `#112538` |
+| Titres, icônes, liens | `#0C3C65` | `#5BB8E8` |
+| Boutons | `#0C3C65` | `#1F6FA8` |
+| Texte / texte secondaire | `#1B2A38` / `#667584` | `#E6EDF3` / `#93A4B5` |
+
 ### À propos
 - Logo SV Pro, version, auteur
 - Mention de la licence AGPL-3.0 avec lien vers le texte officiel
@@ -72,9 +86,9 @@
 
 | Composant | Librairie | Version |
 |---|---|---|
-| Langage | Java | 1.8 |
+| Langage | Java | 17 |
 | SDK minimum | Android 9 (API 28) | — |
-| SDK cible | Android 14 (API 34) | — |
+| SDK cible | Android 17 (API 37) | — |
 | Caméra | AndroidX CameraX | 1.3.1 |
 | Scan codes-barres | Google ML Kit | 17.2.0 |
 | API produits | Open Food Facts | REST v0 |
@@ -117,7 +131,8 @@ CaddyScan/
     └── res/
         ├── layout/                        # 6 activités + 2 items RecyclerView
         ├── drawable/                      # Icônes vectorielles + logo
-        ├── values/                        # Couleurs, thèmes, strings
+        ├── values/                        # Couleurs (mode clair), thème, strings
+        ├── values-night/                  # Couleurs du mode sombre
         ├── menu/                          # Menus toolbar
         └── xml/
             └── file_paths.xml             # Chemins FileProvider
@@ -186,15 +201,16 @@ Schéma Room — table `products` (version 2) :
 ## Installation & compilation
 
 ### Prérequis
-- Android Studio Hedgehog (2023.1.1) ou supérieur
-- JDK 8+
-- Appareil ou émulateur Android 9+ (API 28+) avec caméra
+- Android Studio récent, compatible Android Gradle Plugin 9.2 (Gradle 9.7)
+- JDK 17+
+- Appareil Android 9+ (API 28+) à processeur ARM, avec caméra
+  (les ABI sont limitées à `arm64-v8a` / `armeabi-v7a` : retirer `abiFilters` dans `app/build.gradle` pour un émulateur x86)
 
 ### Étapes
 
 ```bash
-# 1. Extraire le projet
-unzip CaddyScan.zip -d CaddyScan
+# 1. Cloner le dépôt
+git clone https://github.com/samuelvermeulenpro/CaddyScan.git
 
 # 2. Ouvrir dans Android Studio
 #    File → Open → dossier CaddyScan
@@ -205,7 +221,24 @@ unzip CaddyScan.zip -d CaddyScan
 #    Run → Run 'app'  (Maj+F10)
 ```
 
-> ⚠️ En cas de mise à jour depuis une version précédente, désinstaller d'abord l'ancienne version :
+### Signature des builds release
+
+Les identifiants de signature sont lus dans un fichier `keystore.properties` à la racine du projet (ignoré par Git, tout comme le keystore) :
+
+```properties
+storeFile=caddyscan.jks
+storePassword=…
+keyAlias=key0
+keyPassword=…
+```
+
+```bash
+./gradlew assembleRelease   # → app/build/outputs/apk/release/app-release.apk
+```
+
+Sans ce fichier, le build release est signé avec la clé debug.
+
+> ⚠️ Un APK signé avec une autre clé (par exemple un build debug d'Android Studio) ne peut pas mettre à jour la version installée : il faut d'abord la désinstaller, ce qui efface la liste (pensez à l'**exporter** avant) :
 > ```bash
 > adb uninstall fr.svpro.caddyscan
 > ```
