@@ -283,4 +283,4 @@ Texte complet : https://www.gnu.org/licenses/agpl-3.0.html
 
 **Samuel Vermeulen**  
 Consultant Informatique & Internet  
-[SV Pro](https://svpro.fr)
+[SV Pro](https://samuel.vermeulen.pro)
