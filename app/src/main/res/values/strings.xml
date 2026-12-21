@@ -2,9 +2,9 @@
 <resources>
 
     <!-- ══ App ══════════════════════════════════════════════════════════════ -->
-    <string name="app_name">CaddyScan</string>
-    <string name="app_version">Version 1.1.0</string>
-    <string name="app_author">Samuel Vermeuleno</string>
+    <string name="app_name">SVPRO CaddyScan</string>
+    <string name="app_version">Version 1.1.1</string>
+    <string name="app_author">Samuel Vermeulen</string>
     <string name="app_subtitle">Développeur Consultant Informatique &amp; Internet</string>
 
     <!-- ══ Actions communes ══════════════════════════════════════════════════ -->

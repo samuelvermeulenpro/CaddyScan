@@ -1,4 +1,4 @@
-# CaddyScan
+# SVPRO CaddyScan
 
 > Application Android de scan et gestion de produits — **SV Pro**  
 > Samuel Vermeulen · Consultant Informatique & Internet
@@ -7,7 +7,7 @@
 
 ## Présentation
 
-**CaddyScan** est une application Android permettant de scanner le code-barres d'un produit, de récupérer automatiquement ses informations depuis la base collaborative **Open Food Facts**, puis de constituer et gérer une liste personnelle de produits. Les produits peuvent être organisés par groupes, édités manuellement, illustrés par une photo, et sauvegardés au format JSON pour être transférés sur un autre appareil.
+**SVPRO CaddyScan** est une application Android permettant de scanner le code-barres d'un produit, de récupérer automatiquement ses informations depuis la base collaborative **Open Food Facts**, puis de constituer et gérer une liste personnelle de produits. Les produits peuvent être organisés par groupes, édités manuellement, illustrés par une photo, et sauvegardés au format JSON pour être transférés sur un autre appareil.
 
 ---
 
