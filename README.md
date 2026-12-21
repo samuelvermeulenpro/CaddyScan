@@ -85,6 +85,14 @@
 
 *Captures réalisées sur Galaxy Tab S5e (Android 11), version 1.1.0 ; icône en version 1.1.1.*
 
+### Téléphone
+
+| Liste groupée | Fiche produit | Modifier le produit | À propos |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/Screenshot_20261221-182249_CaddyScan.jpg" alt="Liste groupée — téléphone" width="200"> | <img src="docs/screenshots/Screenshot_20261221-181049_CaddyScan.jpg" alt="Fiche produit — téléphone" width="200"> | <img src="docs/screenshots/Screenshot_20261221-182300_CaddyScan.jpg" alt="Modifier le produit — téléphone" width="200"> | <img src="docs/screenshots/Screenshot_20261221-181642_CaddyScan.jpg" alt="À propos — téléphone" width="200"> |
+
+*Captures réalisées sur téléphone, version 1.1.0 (avant le renommage en SVPRO CaddyScan).*
+
 ---
 
 ## Stack technique
